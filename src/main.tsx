@@ -3,8 +3,8 @@ import { createRoot } from 'react-dom/client'
 import { BrowserRouter, Routes, Route } from 'react-router'
 import './index.css'
 import App from './App.tsx'
-import { UsersList } from './users-list.tsx'
-import { UserForm } from './form.tsx'
+import { UsersList } from './components/users-list.tsx'
+import { UserForm } from './components/form.tsx'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
